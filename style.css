@@ -1,0 +1,4 @@
+/* Retouche autorisée : image de fond et voile sombre du hero. */
+#accueil {
+  background: linear-gradient(rgba(0, 0, 0, .65), rgba(0, 0, 0, .65)), url("images/hero.jpg") center / cover no-repeat;
+}
